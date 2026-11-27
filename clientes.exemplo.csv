@@ -1,0 +1,5 @@
+# Agentes que a sua empresa representa na CCEE. Copie para clientes.csv e troque pelos seus.
+# Dados abaixo são fictícios.
+sigla;cnpj;codigo_agente;codigo_perfil
+EMPRESA A;11222333000181;11111;22222
+EMPRESA B;44555666000199;33333;44444

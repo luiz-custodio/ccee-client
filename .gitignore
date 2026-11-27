@@ -1,0 +1,10 @@
+.env
+*.pem
+*.key
+*.pfx
+*.cer
+clientes.csv
+saida/
+__pycache__/
+.pytest_cache/
+.venv/
